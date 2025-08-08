@@ -1,0 +1,7 @@
+﻿public class Library
+{
+    public int Id { get; set; }
+    public string Location { get; set; }
+
+    public List<Book> ListOfBooks { get; set; } = new List<Book>();
+}
